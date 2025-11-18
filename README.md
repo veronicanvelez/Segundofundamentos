@@ -1,0 +1,2 @@
+# Segundofundamentos
+deber pagina estatica 
